@@ -1,0 +1,1674 @@
+/* =====================================
+   TASK 1: CSS FUNDAMENTALS
+   External CSS
+   ===================================== */
+
+
+/* Universal Selector */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Element Selectors */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263247;
+  background-color: #f5f7fc;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #ffffff;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+p {
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+/* ID Selector */
+
+#home {
+  scroll-margin-top: 90px;
+}
+
+
+/* Class Selectors */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e7eaf2;
+}
+
+.navbar {
+  width: min(1100px, 90%);
+  min-height: 76px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #202b45;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #6957d9;
+}
+
+
+/* Navigation Styling */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #45516a;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #6957d9;
+}
+
+
+/* Section Styling */
+
+.section-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 76px 0;
+}
+
+
+/* Home Section */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 55px;
+  min-height: 510px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.eyebrow {
+  color: #6957d9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  color: #202b45;
+  font-size: clamp(36px, 5vw, 58px);
+  margin-bottom: 12px;
+}
+
+.hero h1 span {
+  color: #6957d9;
+}
+
+.hero h2 {
+  color: #526078;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.intro {
+  max-width: 570px;
+  color: #68748a;
+  margin-bottom: 28px;
+}
+
+
+/* Profile Image */
+
+.hero-image-wrap {
+  width: 330px;
+  height: 330px;
+  flex: 0 0 330px;
+  padding: 10px;
+  background: #e8e4ff;
+  border-radius: 50%;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+}
+
+
+/* Buttons */
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  padding: 12px 23px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.primary-button {
+  color: #ffffff;
+  background-color: #6957d9;
+}
+
+.primary-button:hover {
+  background-color: #5140bd;
+}
+
+
+/* About and Contact */
+
+.about,
+.contact {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 48px;
+  text-align: center;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.06);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  color: #202b45;
+  font-size: 34px;
+}
+
+.about-text,
+.contact > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #68748a;
+}
+
+
+/* Skills Section */
+
+.skills {
+  text-align: center;
+}
+
+.skill-list {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  flex: 1 1 220px;
+  max-width: 255px;
+  padding: 25px 22px;
+
+  background: #ffffff;
+  border: 1px solid #e8eaf2;
+  border-radius: 14px;
+
+  text-align: left;
+
+  box-shadow: 0 8px 22px
+  rgba(35, 47, 75, 0.05);
+}
+
+.skill-number {
+  color: #6957d9;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.skill-card h3 {
+  color: #202b45;
+  margin: 12px 0 9px;
+}
+
+.skill-card p {
+  color: #68748a;
+  font-size: 14px;
+}
+
+
+/* Contact Section */
+
+.contact > p {
+  margin-bottom: 24px;
+}
+
+.secondary-button {
+  color: #6957d9;
+  border: 2px solid #6957d9;
+}
+
+.secondary-button:hover {
+  color: #ffffff;
+  background: #6957d9;
+}
+
+
+/* Footer */
+
+.site-footer {
+  padding: 23px 15px;
+  color: #ffffff;
+  background: #202b45;
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: 14px;
+}
+/* =====================================
+   TASK 2: CSS BOX MODEL & STYLING
+   ===================================== */
+
+
+/* Box Model Section */
+
+.box-model-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 60px 35px;
+
+  background-color: #ffffff;
+
+  border: 1px solid #e8eaf2;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.07);
+}
+
+
+/* Section Introduction */
+
+.box-intro {
+  max-width: 650px;
+  margin: 15px auto 35px;
+  padding: 0 10px;
+
+  color: #68748a;
+  text-align: center;
+  line-height: 1.8;
+}
+
+
+/* Box Model Container */
+
+.box-model-container {
+  display: flex;
+
+  flex-direction: row;
+
+  justify-content: center;
+  align-items: stretch;
+
+  gap: 22px;
+
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+
+/* Individual Cards */
+
+.box-card {
+  width: 25%;
+  min-height: 230px;
+
+  margin: 5px;
+  padding: 25px;
+
+  background-color: #f8f7ff;
+
+  border: 1px solid #e1dcff;
+  border-radius: 15px;
+
+  box-shadow: 0 8px 20px
+  rgba(105, 87, 217, 0.08);
+
+  text-align: left;
+
+  transition: 0.3s ease;
+}
+
+
+/* Hover Effect */
+
+.box-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow: 0 14px 28px
+  rgba(105, 87, 217, 0.16);
+}
+
+
+/* Number Styling */
+
+.box-icon {
+  width: 45px;
+  height: 45px;
+
+  margin-bottom: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #ffffff;
+  background-color: #6957d9;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+/* Card Heading */
+
+.box-card h3 {
+  margin-bottom: 12px;
+
+  color: #202b45;
+  font-size: 20px;
+}
+
+
+/* Card Paragraph */
+
+.box-card p {
+  color: #68748a;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Content Alignment */
+
+.box-model-section .section-heading {
+  text-align: center;
+}
+
+
+/* Tablet Layout */
+
+@media screen and (max-width: 900px) {
+
+  .box-model-container {
+    flex-wrap: wrap;
+  }
+
+  .box-card {
+    width: 40%;
+  }
+
+}
+
+
+/* Mobile Layout */
+
+@media screen and (max-width: 600px) {
+
+  .box-model-section {
+    padding: 40px 18px;
+  }
+
+  .box-model-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .box-card {
+    width: 100%;
+    max-width: 350px;
+    margin: 0;
+  }
+
+}
+/* =====================================
+   TASK 3: CSS FLEXBOX LAYOUT
+   ===================================== */
+
+
+/* Main Flexbox Section */
+
+.flexbox-section {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: 40px auto;
+  padding: 60px 35px;
+
+  background-color: #ffffff;
+
+  border: 1px solid #e8eaf2;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.07);
+}
+
+
+/* Introduction */
+
+.flex-intro {
+  max-width: 700px;
+
+  margin: 15px auto 35px;
+  padding: 10px;
+
+  color: #68748a;
+
+  text-align: center;
+  line-height: 1.8;
+}
+
+
+/* Flex Container */
+
+.flex-container {
+
+  display: flex;
+
+  flex-direction: row;
+
+  justify-content: space-between;
+
+  align-items: stretch;
+
+  gap: 20px;
+
+  width: 100%;
+
+  margin: 35px auto;
+
+}
+
+
+/* Flex Items */
+
+.flex-card {
+
+  flex: 1;
+
+  min-height: 230px;
+
+  padding: 25px;
+
+  background-color: #f8f7ff;
+
+  border: 1px solid #e1dcff;
+
+  border-radius: 15px;
+
+  box-shadow: 0 8px 20px
+  rgba(105, 87, 217, 0.08);
+
+  transition: 0.3s ease;
+
+}
+
+
+/* Hover Effect */
+
+.flex-card:hover {
+
+  transform: translateY(-7px);
+
+  box-shadow: 0 14px 28px
+  rgba(105, 87, 217, 0.16);
+
+}
+
+
+/* Flex Icons */
+
+.flex-icon {
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  margin-bottom: 18px;
+
+  color: #ffffff;
+
+  background-color: #6957d9;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+}
+
+
+/* Flex Card Heading */
+
+.flex-card h3 {
+
+  margin-bottom: 12px;
+
+  color: #202b45;
+
+  font-size: 19px;
+
+}
+
+
+/* Flex Card Paragraph */
+
+.flex-card p {
+
+  color: #68748a;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+}
+
+
+/* Direction Demonstration */
+
+.direction-demo {
+
+  margin-top: 45px;
+
+  padding: 30px;
+
+  background-color: #f5f7fc;
+
+  border: 1px solid #e1e5f0;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+}
+
+
+.direction-demo h3 {
+
+  color: #202b45;
+
+  margin-bottom: 10px;
+
+}
+
+
+.direction-demo p {
+
+  color: #68748a;
+
+  margin-bottom: 25px;
+
+}
+
+
+/* Flex Direction Row */
+
+.direction-container {
+
+  display: flex;
+
+  flex-direction: row;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 20px;
+
+}
+
+
+.direction-item {
+
+  width: 140px;
+
+  padding: 20px;
+
+  color: #ffffff;
+
+  background-color: #6957d9;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+}
+
+
+/* Tablet Layout */
+
+@media screen and (max-width: 900px) {
+
+  .flex-container {
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+  }
+
+  .flex-card {
+
+    flex: 1 1 40%;
+
+  }
+
+}
+
+
+/* Mobile Layout */
+
+@media screen and (max-width: 600px) {
+
+  .flexbox-section {
+
+    padding: 40px 18px;
+
+  }
+
+  .flex-container {
+
+    flex-direction: column;
+
+    align-items: center;
+
+  }
+
+  .flex-card {
+
+    width: 100%;
+
+    flex: auto;
+
+  }
+
+  .direction-container {
+
+    flex-direction: column;
+
+    align-items: center;
+
+  }
+
+}
+/* =====================================
+   TASK 4: CSS GRID LAYOUT
+   ===================================== */
+
+
+/* Main Grid Section */
+
+.grid-section {
+
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 40px auto;
+
+  padding: 60px 35px;
+
+  background-color: #ffffff;
+
+  border: 1px solid #e8eaf2;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.07);
+
+}
+
+
+/* Grid Introduction */
+
+.grid-intro {
+
+  max-width: 700px;
+
+  margin: 15px auto 35px;
+
+  padding: 10px;
+
+  color: #68748a;
+
+  text-align: center;
+
+  line-height: 1.8;
+
+}
+
+
+/* Grid Container */
+
+.grid-container {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  grid-template-rows: auto auto;
+
+  gap: 22px;
+
+  width: 100%;
+
+  margin: 35px auto;
+
+}
+
+
+/* Grid Cards */
+
+.grid-card {
+
+  min-height: 200px;
+
+  padding: 25px;
+
+  background-color: #f8f7ff;
+
+  border: 1px solid #e1dcff;
+
+  border-radius: 15px;
+
+  box-shadow: 0 8px 20px
+  rgba(105, 87, 217, 0.08);
+
+  transition: 0.3s ease;
+
+}
+
+
+/* Grid Card Hover */
+
+.grid-card:hover {
+
+  transform: translateY(-7px);
+
+  box-shadow: 0 14px 28px
+  rgba(105, 87, 217, 0.16);
+
+}
+
+
+/* Grid Numbers */
+
+.grid-number {
+
+  display: inline-block;
+
+  margin-bottom: 15px;
+
+  color: #6957d9;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+}
+
+
+/* Grid Headings */
+
+.grid-card h3 {
+
+  margin-bottom: 12px;
+
+  color: #202b45;
+
+  font-size: 19px;
+
+}
+
+
+/* Grid Paragraphs */
+
+.grid-card p {
+
+  color: #68748a;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+}
+
+
+/* Grid Demonstration */
+
+.grid-demo {
+
+  margin-top: 45px;
+
+  padding: 30px;
+
+  background-color: #f5f7fc;
+
+  border: 1px solid #e1e5f0;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+}
+
+
+.grid-demo h3 {
+
+  color: #202b45;
+
+  margin-bottom: 10px;
+
+}
+
+
+.grid-demo > p {
+
+  color: #68748a;
+
+  margin-bottom: 25px;
+
+}
+
+
+/* Demo Grid Container */
+
+.demo-grid-container {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  grid-template-rows: repeat(2, 80px);
+
+  gap: 15px;
+
+}
+
+
+/* Demo Grid Items */
+
+.demo-grid-item {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #ffffff;
+
+  background-color: #6957d9;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+}
+
+
+/* Tablet Layout */
+
+@media screen and (max-width: 900px) {
+
+  .grid-container {
+
+    grid-template-columns: repeat(2, 1fr);
+
+  }
+
+}
+
+
+/* Mobile Layout */
+
+@media screen and (max-width: 600px) {
+
+  .grid-section {
+
+    padding: 40px 18px;
+
+  }
+
+  .grid-container {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .demo-grid-container {
+
+    grid-template-columns: repeat(2, 1fr);
+
+    grid-template-rows: auto;
+
+  }
+
+  .demo-grid-item {
+
+    min-height: 70px;
+
+  }
+
+}
+/* =========================================
+   TASK 5: RESPONSIVE DESIGN
+   USING CSS MEDIA QUERIES
+========================================= */
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+   Screen width: 900px
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+  /* Navigation */
+
+  .navbar {
+    width: 92%;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+
+  /* Hero Section */
+
+  .hero {
+    gap: 30px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-image-wrap {
+    width: 260px;
+    height: 260px;
+    flex-basis: 260px;
+  }
+
+
+  /* Section Spacing */
+
+  .section-container {
+    width: 92%;
+    padding: 55px 0;
+  }
+
+
+  /* Skills Cards */
+
+  .skill-list {
+    justify-content: center;
+  }
+
+  .skill-card {
+    flex: 1 1 40%;
+  }
+
+
+  /* Box Model */
+
+  .box-model-container {
+    flex-wrap: wrap;
+  }
+
+  .box-card {
+    width: 40%;
+  }
+
+
+  /* Flexbox */
+
+  .flex-container {
+    flex-wrap: wrap;
+  }
+
+  .flex-card {
+    flex: 1 1 40%;
+  }
+
+
+  /* CSS Grid */
+
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   Screen width: 600px
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+
+  /* General Styling */
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .section-container {
+    width: 92%;
+    padding: 40px 0;
+  }
+
+
+  /* Navigation */
+
+  .navbar {
+    width: 92%;
+    padding: 15px 0;
+
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+
+  /* Hero Section */
+
+  .hero {
+    flex-direction: column-reverse;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    gap: 30px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 19px;
+  }
+
+  .intro {
+    font-size: 14px;
+  }
+
+
+  /* Profile Image */
+
+  .hero-image-wrap {
+    width: 220px;
+    height: 220px;
+
+    flex: 0 0 220px;
+  }
+
+
+  /* About Section */
+
+  .about,
+  .contact {
+    padding: 35px 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .about-text,
+  .contact > p {
+    font-size: 14px;
+  }
+
+
+  /* Skills Section */
+
+  .skill-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skill-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+
+  /* Task 2: Box Model */
+
+  .box-model-section {
+    width: 92%;
+    padding: 35px 18px;
+  }
+
+  .box-model-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box-card {
+    width: 100%;
+    max-width: 350px;
+    margin: 0;
+  }
+
+
+  /* Task 3: Flexbox */
+
+  .flexbox-section {
+    width: 92%;
+    padding: 35px 18px;
+  }
+
+  .flex-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flex-card {
+    width: 100%;
+    flex: auto;
+  }
+
+  .direction-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .direction-item {
+    width: 100%;
+    max-width: 200px;
+  }
+
+
+  /* Task 4: CSS Grid */
+
+  .grid-section {
+    width: 92%;
+    padding: 35px 18px;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .demo-grid-item {
+    min-height: 65px;
+  }
+
+
+  /* Typography */
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+
+  /* Buttons */
+
+  .primary-button,
+  .secondary-button {
+    padding: 11px 20px;
+    font-size: 14px;
+  }
+
+
+  /* Footer */
+
+  .site-footer {
+    padding: 20px 15px;
+  }
+
+  .site-footer p {
+    font-size: 12px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE DESIGN
+   Screen width: 380px
+========================================= */
+
+@media screen and (max-width: 380px) {
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero h2 {
+    font-size: 17px;
+  }
+
+  .hero-image-wrap {
+    width: 185px;
+    height: 185px;
+    flex-basis: 185px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+}
+/* =========================================
+   TASK 6: MINI CSS PROJECT
+   PERSONAL PORTFOLIO WEBSITE
+========================================= */
+
+
+/* Main Projects Section */
+
+.projects-section {
+
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 40px auto;
+
+  padding: 60px 35px;
+
+  background-color: #ffffff;
+
+  border: 1px solid #e8eaf2;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.07);
+
+}
+
+
+/* Project Introduction */
+
+.project-intro {
+
+  max-width: 650px;
+
+  margin: 15px auto 35px;
+
+  color: #68748a;
+
+  text-align: center;
+
+  line-height: 1.8;
+
+}
+
+
+/* Project Grid */
+
+.project-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+
+  width: 100%;
+
+  margin: 35px auto;
+
+}
+
+
+/* Project Card */
+
+.project-card {
+
+  overflow: hidden;
+
+  background-color: #ffffff;
+
+  border: 1px solid #e8eaf2;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 25px
+  rgba(35, 47, 75, 0.07);
+
+  transition: 0.3s ease;
+
+}
+
+
+/* Hover Effect */
+
+.project-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow: 0 15px 30px
+  rgba(105, 87, 217, 0.15);
+
+}
+
+
+/* Project Image Areas */
+
+.project-image {
+
+  height: 170px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #ffffff;
+
+  font-size: 45px;
+
+  font-weight: bold;
+
+}
+
+
+/* Project Backgrounds */
+
+.project-one {
+
+  background: linear-gradient(
+    135deg,
+    #6957d9,
+    #a69bf5
+  );
+
+}
+
+
+.project-two {
+
+  background: linear-gradient(
+    135deg,
+    #4057a8,
+    #8299e8
+  );
+
+}
+
+
+.project-three {
+
+  background: linear-gradient(
+    135deg,
+    #247e91,
+    #73c2cc
+  );
+
+}
+
+
+/* Project Content */
+
+.project-content {
+
+  padding: 25px;
+
+}
+
+
+.project-content h3 {
+
+  margin-bottom: 12px;
+
+  color: #202b45;
+
+  font-size: 19px;
+
+}
+
+
+.project-content p {
+
+  margin-bottom: 20px;
+
+  color: #68748a;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+}
+
+
+/* Project Tags - Flexbox */
+
+.project-tags {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+}
+
+
+.project-tags span {
+
+  padding: 6px 11px;
+
+  color: #6957d9;
+
+  background-color: #f0edff;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+}
+
+
+/* Project Conclusion Section */
+
+.project-conclusion {
+
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 40px auto;
+
+  padding: 55px 30px;
+
+  background-color: #202b45;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px
+  rgba(35, 47, 75, 0.12);
+
+}
+
+
+.project-conclusion h2 {
+
+  margin-bottom: 15px;
+
+  color: #ffffff;
+
+  font-size: 30px;
+
+}
+
+
+.project-conclusion p {
+
+  max-width: 650px;
+
+  margin: 0 auto 25px;
+
+  color: #d2d8e7;
+
+  line-height: 1.8;
+
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+  .project-grid {
+
+    grid-template-columns: repeat(2, 1fr);
+
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+  .projects-section {
+
+    width: 92%;
+
+    padding: 40px 18px;
+
+  }
+
+  .project-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .project-image {
+
+    height: 150px;
+
+  }
+
+  .project-conclusion {
+
+    width: 92%;
+
+    padding: 40px 20px;
+
+  }
+
+  .project-conclusion h2 {
+
+    font-size: 24px;
+
+  }
+
+  .project-conclusion p {
+
+    font-size: 14px;
+
+  }
+
+}

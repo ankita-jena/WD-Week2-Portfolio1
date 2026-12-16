@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="author" content="ANKITA JENA">
+
+  <title>CSS Fundamentals | ANKITA JENA</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="site-header">
+
+  <nav class="navbar">
+
+    <a href="#home" class="logo">ANKITA<span>.</span></a>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+  </nav>
+
+</header>
+
+<!-- Main Section -->
+<main>
+
+  <!-- Home Section -->
+  <section class="hero section-container" id="home">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+      <h1>Hi, I'm <span>ANKITA JENA</span></h1>
+
+      <h2>B.Tech CSE (AI & ML) Student</h2>
+
+      <p class="intro">
+        I am learning programming and web development.
+        I enjoy exploring technology and building useful
+        projects while improving my skills.
+      </p>
+
+      <a href="#about" class="primary-button">
+        Explore More
+      </a>
+
+    </div>
+
+    <div class="hero-image-wrap">
+
+      <img src="img/profile.jpeg"
+           alt="Profile Photo of Ankita Jena"
+           class="profile-image">
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section class="about section-container" id="about">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">GET TO KNOW ME</p>
+
+      <h2>About Me</h2>
+
+    </div>
+
+    <p class="about-text">
+      I am a B.Tech student specializing in Computer Science
+      and Engineering with Artificial Intelligence and
+      Machine Learning.
+
+      I am developing my knowledge of programming,
+      databases and web technologies.
+
+      My goal is to gain practical experience and become
+      a skilled software developer.
+    </p>
+
+  </section>
+  <!-- CSS BOX MODEL SECTION -->
+
+  <section class="box-model-section section-container" id="box-model">
+
+    <div class="section-heading">
+      <p class="eyebrow">CSS FUNDAMENTALS</p>
+      <h2>Understanding CSS Box Model</h2>
+      <p class="box-intro">
+        The CSS Box Model controls the size, spacing and appearance
+        of elements on a webpage.
+      </p>
+    </div>
+
+    <div class="box-model-container">
+
+      <div class="box-card">
+        <div class="box-icon">01</div>
+        <h3>Content</h3>
+        <p>
+          Content is the actual text, image or information
+          displayed inside an HTML element.
+        </p>
+      </div>
+
+      <div class="box-card">
+        <div class="box-icon">02</div>
+        <h3>Padding</h3>
+        <p>
+          Padding creates space between the content
+          and the border of an element.
+        </p>
+      </div>
+
+      <div class="box-card">
+        <div class="box-icon">03</div>
+        <h3>Border</h3>
+        <p>
+          Border surrounds the content and padding
+          of an HTML element.
+        </p>
+      </div>
+
+      <div class="box-card">
+        <div class="box-icon">04</div>
+        <h3>Margin</h3>
+        <p>
+          Margin creates space outside the border
+          between different elements.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- =================================
+     TASK 3: FLEXBOX LAYOUT
+================================= -->
+
+  <section class="flexbox-section section-container" id="flexbox">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">CSS FUNDAMENTALS</p>
+
+      <h2>Understanding CSS Flexbox</h2>
+
+      <p class="flex-intro">
+        Flexbox is a CSS layout technique used to arrange
+        elements in rows or columns with proper spacing
+        and alignment.
+      </p>
+
+    </div>
+
+    <!-- Flex Container -->
+
+    <div class="flex-container">
+
+      <!-- Flex Item 1 -->
+
+      <div class="flex-card">
+
+        <div class="flex-icon">01</div>
+
+        <h3>Flex Direction</h3>
+
+        <p>
+          Flex direction controls whether items are
+          arranged in a row or column.
+        </p>
+
+      </div>
+
+
+      <!-- Flex Item 2 -->
+
+      <div class="flex-card">
+
+        <div class="flex-icon">02</div>
+
+        <h3>Justify Content</h3>
+
+        <p>
+          Justify content controls the horizontal
+          distribution and spacing of flex items.
+        </p>
+
+      </div>
+
+
+      <!-- Flex Item 3 -->
+
+      <div class="flex-card">
+
+        <div class="flex-icon">03</div>
+
+        <h3>Align Items</h3>
+
+        <p>
+          Align items controls the alignment of
+          elements along the cross axis.
+        </p>
+
+      </div>
+
+
+      <!-- Flex Item 4 -->
+
+      <div class="flex-card">
+
+        <div class="flex-icon">04</div>
+
+        <h3>Gap Property</h3>
+
+        <p>
+          Gap creates equal spacing between
+          flex items inside a container.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- Flexbox Direction Demonstration -->
+
+    <div class="direction-demo">
+
+      <h3>Flexbox Direction Demonstration</h3>
+
+      <p>Display: Flex | Flex Direction: Row</p>
+
+      <div class="direction-container">
+
+        <div class="direction-item">Item 1</div>
+
+        <div class="direction-item">Item 2</div>
+
+        <div class="direction-item">Item 3</div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- =================================
+     TASK 4: CSS GRID LAYOUT
+================================= -->
+
+  <section class="grid-section section-container" id="grid">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">CSS FUNDAMENTALS</p>
+
+      <h2>Understanding CSS Grid</h2>
+
+      <p class="grid-intro">
+        CSS Grid is a two-dimensional layout system
+        used to create structured rows and columns
+        for webpage elements.
+      </p>
+
+    </div>
+
+
+    <!-- Grid Container -->
+
+    <div class="grid-container">
+
+      <!-- Grid Item 1 -->
+
+      <div class="grid-card grid-item-one">
+
+        <span class="grid-number">01</span>
+
+        <h3>Grid Container</h3>
+
+        <p>
+          A grid container is created using
+          display: grid.
+        </p>
+
+      </div>
+
+
+      <!-- Grid Item 2 -->
+
+      <div class="grid-card">
+
+        <span class="grid-number">02</span>
+
+        <h3>Grid Rows</h3>
+
+        <p>
+          Grid rows arrange elements vertically
+          inside the layout.
+        </p>
+
+      </div>
+
+
+      <!-- Grid Item 3 -->
+
+      <div class="grid-card">
+
+        <span class="grid-number">03</span>
+
+        <h3>Grid Columns</h3>
+
+        <p>
+          Grid columns arrange elements
+          horizontally.
+        </p>
+
+      </div>
+
+
+      <!-- Grid Item 4 -->
+
+      <div class="grid-card">
+
+        <span class="grid-number">04</span>
+
+        <h3>Grid Gap</h3>
+
+        <p>
+          Grid gap creates spacing between
+          rows and columns.
+        </p>
+
+      </div>
+
+
+      <!-- Grid Item 5 -->
+
+      <div class="grid-card">
+
+        <span class="grid-number">05</span>
+
+        <h3>Grid Placement</h3>
+
+        <p>
+          Grid placement controls where
+          individual items appear.
+        </p>
+
+      </div>
+
+
+      <!-- Grid Item 6 -->
+
+      <div class="grid-card">
+
+        <span class="grid-number">06</span>
+
+        <h3>Grid Layout</h3>
+
+        <p>
+          Grid creates organized and
+          responsive webpage layouts.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- Grid Layout Demonstration -->
+
+    <div class="grid-demo">
+
+      <h3>CSS Grid Demonstration</h3>
+
+      <p>Display: Grid | 3 Columns</p>
+
+      <div class="demo-grid-container">
+
+        <div class="demo-grid-item">Grid 1</div>
+
+        <div class="demo-grid-item">Grid 2</div>
+
+        <div class="demo-grid-item">Grid 3</div>
+
+        <div class="demo-grid-item">Grid 4</div>
+
+        <div class="demo-grid-item">Grid 5</div>
+
+        <div class="demo-grid-item">Grid 6</div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- =================================
+     TASK 6: MINI CSS PROJECT
+     PERSONAL PORTFOLIO
+================================= -->
+
+  <section class="projects-section section-container" id="projects">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">MY WORK</p>
+
+      <h2>My Projects</h2>
+
+      <p class="project-intro">
+        Here are some of the technologies and projects
+        I am exploring during my learning journey.
+      </p>
+
+    </div>
+
+
+    <!-- Project Grid -->
+
+    <div class="project-grid">
+
+
+      <!-- Project 1 -->
+
+      <article class="project-card">
+
+        <div class="project-image project-one">
+          <span>01</span>
+        </div>
+
+        <div class="project-content">
+
+          <h3>Personal Portfolio Website</h3>
+
+          <p>
+            A personal portfolio website created
+            using HTML and CSS to showcase my
+            profile, skills and learning journey.
+          </p>
+
+          <div class="project-tags">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Flexbox</span>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- Project 2 -->
+
+      <article class="project-card">
+
+        <div class="project-image project-two">
+          <span>02</span>
+        </div>
+
+        <div class="project-content">
+
+          <h3>AI & ML Learning</h3>
+
+          <p>
+            Exploring Artificial Intelligence
+            and Machine Learning concepts through
+            programming and practical learning.
+          </p>
+
+          <div class="project-tags">
+
+            <span>AI</span>
+            <span>Machine Learning</span>
+            <span>Python</span>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- Project 3 -->
+
+      <article class="project-card">
+
+        <div class="project-image project-three">
+          <span>03</span>
+        </div>
+
+        <div class="project-content">
+
+          <h3>Database Management</h3>
+
+          <p>
+            Learning database management,
+            SQL queries and relational database
+            concepts.
+          </p>
+
+          <div class="project-tags">
+
+            <span>MySQL</span>
+            <span>DBMS</span>
+            <span>SQL</span>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- Mini Project Conclusion -->
+
+  <section class="project-conclusion">
+
+    <h2>Always Learning, Always Growing!</h2>
+
+    <p>
+      My journey in technology is just beginning.
+      I am continuously learning new skills,
+      exploring ideas and improving my abilities
+      to build useful projects.
+    </p>
+
+    <a href="#contact" class="primary-button">
+      Contact Me
+    </a>
+
+  </section>
+  <!-- Skills Section -->
+  <section class="skills section-container" id="skills">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+
+      <h2>My Skills</h2>
+
+    </div>
+
+    <div class="skill-list">
+
+      <article class="skill-card">
+
+        <span class="skill-number">01</span>
+
+        <h3>Java</h3>
+
+        <p>
+          Learning object-oriented programming
+          and problem solving.
+        </p>
+
+      </article>
+
+      <article class="skill-card">
+
+        <span class="skill-number">02</span>
+
+        <h3>C Programming</h3>
+
+        <p>
+          Practicing programming fundamentals
+          and data structures.
+        </p>
+
+      </article>
+
+      <article class="skill-card">
+
+        <span class="skill-number">03</span>
+
+        <h3>MySQL</h3>
+
+        <p>
+          Understanding databases and
+          writing SQL queries.
+        </p>
+
+      </article>
+
+      <article class="skill-card">
+
+        <span class="skill-number">04</span>
+
+        <h3>HTML & CSS</h3>
+
+        <p>
+          Creating and styling structured
+          webpages.
+        </p>
+
+      </article>
+
+      <div class="skill-card">
+
+        <span class="skill-number">05</span>
+
+        <h3>Python</h3>
+
+        <p>
+          Learning Python programming,
+          basic concepts and problem solving.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section-container" id="contact">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">LET'S CONNECT</p>
+
+      <h2>Contact</h2>
+
+    </div>
+
+    <p>
+      Thank you for visiting my portfolio.
+      I look forward to learning, collaborating
+      and building new projects.
+    </p>
+
+    <a href="mailto:ankitajena@example.com"
+       class="secondary-button">
+      Send an Email
+    </a>
+    <h3>Contact Me</h3>
+
+    <p>Phone: +91 8917207165</p>
+
+    <a href="tel:+918917207165" class="secondary-button">
+      Call Me
+    </a>
+
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+
+  <p>
+    &copy; 2026 Ankita Jena |
+    CSS Fundamentals – Task 1
+  </p>
+
+</footer>
+
+</body>
+</html>
